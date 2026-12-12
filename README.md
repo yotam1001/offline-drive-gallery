@@ -1,5 +1,7 @@
 # Offline Drive Gallery
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/yotam1001)
+
 Search files on disconnected drives and browse stored media thumbnails in a local Windows app. Add a drive or folder once, then search its catalog after unplugging it. The app reads source files; it does not move, rename, or delete them.
 
 **[Project page](https://yotam1001.github.io/offline-drive-gallery/)** · **[Latest Windows download](https://github.com/yotam1001/offline-drive-gallery/releases/latest/download/OfflineDriveGallery-win-x64.zip)**
